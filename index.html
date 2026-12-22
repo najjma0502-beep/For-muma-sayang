@@ -1,0 +1,323 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>For My Lovely Mamah ♡</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,500&family=Poppins:wght@300;400;500;600&family=Caveat:wght@500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <audio id="music" loop>
+    <source src="music/background.mp3" type="audio/mpeg">
+  </audio>
+
+  <button class="music" onclick="toggleMusic()" id="musicBtn">
+    ♫ Play Music
+  </button>
+
+  <!-- SLIDE 1 -->
+  <section class="slide active">
+
+    <p class="eyebrow">A SPECIAL LITTLE GIFT</p>
+
+    <h1>For My<br>Lovely Mamah</h1>
+
+    <p class="desc">
+      A little scrapbook filled with love,
+      memories, and everything about you.
+    </p>
+
+    <div class="decor">🌷 🎀 🤍</div>
+
+    <div class="envelope" id="envelope" onclick="openEnvelope()"></div>
+
+    <p class="script">Open your little surprise, Mamah ♡</p>
+    <p class="envelope-label">Made with love by Mbak</p>
+
+  </section>
+
+  <!-- SLIDE 2 -->
+  <section class="slide">
+
+    <p class="eyebrow">CHAPTER 01</p>
+    <h2>About My Mamah</h2>
+
+    <div class="paper">
+
+      <div class="decor">🎀</div>
+
+      <p class="script">My favorite woman in the world.</p>
+
+      <p class="desc">
+        Mamah adalah perempuan yang punya tempat
+        paling spesial di hati Mbak.
+        Kadang sabar banget, kadang juga galak,
+        tapi Mbak tahu semuanya adalah salah satu
+        cara Mamah menunjukkan rasa sayang
+        kepada anak-anaknya.
+      </p>
+
+      <p class="desc">
+        Mamah mungkin nggak selalu mengungkapkan
+        semuanya dengan kata-kata, tapi kasih sayang
+        Mamah selalu punya caranya sendiri.
+      </p>
+
+      <div class="decor">♡ ♡ ♡</div>
+
+    </div>
+  </section>
+
+  <!-- SLIDE 3 -->
+  <section class="slide">
+
+    <p class="eyebrow">CHAPTER 02</p>
+    <h2>Things Mamah Loves</h2>
+
+    <p class="script">A little pink world 🎀</p>
+
+    <div class="paper">
+
+      <div class="decor">🩷 🌸 🎀 🩷</div>
+
+      <h3>Everything Pink!</h3>
+
+      <p class="desc">
+        Kalau ada sesuatu yang berwarna pink,
+        kemungkinan besar Mamah suka!
+        Pink bukan sekadar warna favorit,
+        tapi sudah jadi bagian dari dunia Mamah.
+      </p>
+
+      <p class="script">Life is better in pink.</p>
+
+    </div>
+  </section>
+
+  <!-- SLIDE 4 -->
+  <section class="slide">
+
+    <p class="eyebrow">CHAPTER 03</p>
+    <h2>Mamah's Little Activities</h2>
+
+    <p class="desc">
+      Hal-hal kecil yang menjadi bagian
+      dari keseharian Mamah.
+    </p>
+
+    <div class="grid">
+
+      <div class="food">
+        <div class="emoji">🏃🏻‍♀️</div>
+        <h3>Jogging</h3>
+        <p>Tetap semangat jogging ya mah, biar tetep sehat n awet muda!!.</p>
+      </div>
+
+      <div class="food">
+        <div class="emoji">🍳</div>
+        <h3>Cooking</h3>
+        <p>Selalu enak, dan nggak pernah gagal!. 
+           Sekalipun sebelumnya belum pernah coba bikin.</p>
+      </div>
+
+      <div class="food full">
+        <div class="emoji">🧘🏻‍♀️</div>
+        <h3>Olahraga</h3>
+        <p>Selalu berusaha aktif dan menjaga kesehatan. So proud of you, Mamah!</p>
+      </div>
+
+    </div>
+
+    <p class="script space-top">Our active and lovely Mamah ♡</p>
+
+  </section>
+
+  <!-- SLIDE 5 -->
+  <section class="slide">
+
+    <p class="eyebrow">CHAPTER 04</p>
+    <h2>Mamah's Favorite Food</h2>
+
+    <p class="desc">Makanan favorit perempuan kesayangan kita!</p>
+
+    <div class="grid">
+
+      <div class="food">
+        <div class="emoji">🥬</div>
+        <h3>Pare</h3>
+        <p>Rasanya pahit pol!. 
+           Tapi ntahlah mamah suka banget sama sayur ini.</p>
+      </div>
+
+      <div class="food">
+        <div class="emoji">🍜</div>
+        <h3>Bakso Keju</h3>
+        <p>Makanan kesukaan mamah yang berkuah!!.</p>
+      </div>
+
+      <div class="food">
+        <div class="emoji">🍚</div>
+        <h3>Nasi Tiwul</h3>
+        <p>Beuhhh buatan Lek Ten, The Best!!.</p>
+      </div>
+
+      <div class="food">
+        <div class="emoji">🍛</div>
+        <h3>Rendang</h3>
+        <p>Nah ini ngga kalah sama yang lain!, yang ini 
+          mesti g pernah lupa dipesen mamah tiap ke RM Naspad!.</p>
+      </div>
+
+    </div>
+
+    <p class="script space-top">Mamah's favorite Food ♡</p>
+
+  </section>
+
+  <!-- SLIDE 6 -->
+  <section class="slide">
+
+    <p class="eyebrow">CHAPTER 05</p>
+    <h2>Our Little Memories</h2>
+
+    <p class="desc">
+      Every picture holds a little piece of our love ♡
+    </p>
+
+    <div class="photo-grid">
+
+      <div class="polaroid">
+        <img src="mama.jpg" alt="Mamah">
+        <p>My lovely Mamah ♡</p>
+      </div>
+
+      <div class="polaroid">
+        <img src="Jogging.png" alt="Mamah jogging">
+        <p>First Fun Run 🌷</p>
+      </div>
+
+      <div class="polaroid">
+        <img src="Umroh.png" alt="Mamah memasak">
+        <p>First Umroh  💗</p>
+      </div>
+
+      <div class="polaroid">
+        <img src="medal.png" alt="Foto keluarga">
+        <p>First Medal from Fun Run</p>
+      </div>
+
+    </div>
+
+    <p class="script">I will remember everything about you, Mom. ♡</p>
+
+  </section>
+
+  <!-- SLIDE 7 -->
+  <section class="slide">
+
+    <p class="eyebrow">CHAPTER 06</p>
+    <h2>Things I Want You To Know</h2>
+
+    <div class="paper">
+
+      <div class="decor">💌</div>
+
+      <p class="desc">
+        Mamah, Mbak mungkin belum selalu bisa
+        jadi anak yang sempurna.
+      </p>
+
+      <p class="desc">
+         Mungkin terkadang masih suka bikin
+      Mamah kesel, belum selalu nurut,
+      atau belum bisa ngertiin Mamah sepenuhnya.
+      </p>
+
+      <p class="desc">
+          Tapi satu hal yang harus Mamah tahu,
+      Mbak selalu bersyukur dan bangga punya ibu kayak mamahh..
+      </p>
+
+      <p class="desc">
+         Terima kasih udah mau selalu sabar,
+      udah  sayang, udah perhatian, udah selalu sabar nunggu 
+      anak2 nya tiap prosesnya sampe mbak n adek"
+      bisa dalam hal apapun itu.
+        Makasih ya mah..🤍
+      </p>
+
+      <div class="decor">🌷🤍🌷</div>
+
+    </div>
+  </section>
+
+  <!-- SLIDE 8 -->
+  <section class="slide">
+
+    <p class="eyebrow">THE LAST CHAPTER</p>
+
+    <h1>Happy Mother's Day!</h1>
+
+    <div class="final-heart">💗</div>
+
+    <div class="paper">
+
+      <h2>Dear Mamah...</h2>
+
+      <p class="desc">
+        Semoga Mamah selalu sehat,
+        panjang umur, bahagia,
+        dan selalu dikelilingi hal-hal baik.
+      </p>
+
+      <p class="desc">
+        Semoga semua impian Mamah bisa terwujud.
+        Semoga setiap langkah Mamah selalu
+        dipenuhi kebahagiaan.
+      </p>
+
+      <p class="desc">
+        Jangan lupa tetap jadi Mamah yang
+        suka pink, rajin olahraga,
+        dan selalu punya semangat!
+      </p>
+
+      <h2 class="space-top">I LOVE YOU, MAMAH!</h2>
+
+      <p class="script">With love, Mbak ♡</p>
+
+      <div class="decor">🌷🎀🩷</div>
+
+    </div>
+
+  </section>
+
+  <!-- NAVIGATION -->
+  <div class="navigation">
+
+    <button class="navbtn" onclick="previousSlide()" id="prevBtn">
+      ← Back
+    </button>
+
+    <span id="pageNumber">01 / 08</span>
+
+    <button class="navbtn" onclick="nextSlide()" id="nextBtn">
+      Next →
+    </button>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
